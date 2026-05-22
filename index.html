@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>东京华人保洁 | 退租清扫·家庭清洁 | 净洁生活</title>
+<meta name="description" content="东京华人专业保洁，覆盖23区。退租还原清扫、入住前全屋打扫、浴室深洁、厨房油污处理。华人师傅，中文沟通，发图5分钟出价，满意再付款。LINE/微信当天可约。">
+<meta name="keywords" content="东京保洁,日本华人清洁,退租清扫,东京家政,房屋清洁,入居清扫,东京打扫,浴室清洁,东京家庭保洁,退押金清扫">
+
+<!-- Open Graph -->
+<meta property="og:title" content="东京华人保洁 | 退租清扫·家庭清洁 | 净洁生活">
+<meta property="og:description" content="东京华人专业保洁，退租清扫/家庭日常/浴室深洁。华人师傅，中文沟通，发图5分钟出价，满意再付款。LINE/微信均可预约。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+
+<!-- 结构化数据 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "净洁生活",
+  "description": "东京华人专业家庭清洁服务，覆盖23区",
+  "areaServed": {
+    "@type": "City",
+    "name": "Tokyo",
+    "addressCountry": "JP"
+  },
+  "availableLanguage": ["Chinese", "Japanese"],
+  "serviceType": ["退租清扫","家庭保洁","浴室清洁","厨房清洁","入住前打扫"],
+  "priceRange": "¥¥",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --sky:    #E8F4F8;
+  --sky-d:  #C2DDE8;
+  --blue:   #3A8FA8;
+  --blue-d: #2A6F84;
+  --blue-l: #F0F9FC;
+  --green:  #4CAF82;
+  --green-l:#EDF7F2;
+  --cream:  #FAFAF8;
+  --white:  #FFFFFF;
+  --text:   #1E2D35;
+  --muted:  #7A96A0;
+  --border: #D8ECF2;
+  --warn:   #E8A23A;
+}
+
+html{scroll-behavior:smooth}
+body{
+  font-family:'Noto Sans SC',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.75;
+  font-size:15px;
+}
+
+/* ── 水波纹背景 ── */
+.wave-bg{
+  position:absolute;top:0;left:0;width:100%;height:100%;
+  overflow:hidden;pointer-events:none;z-index:0;
+}
+.wave-bg svg{position:absolute;bottom:0;left:0;width:100%}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(250,250,248,0.95);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+  padding:0 1.5rem;
+  display:flex;align-items:center;justify-content:space-between;
+  height:56px;
+}
+.logo{
+  display:flex;align-items:center;gap:0.6rem;
+}
+.logo-icon{
+  width:34px;height:34px;background:var(--blue);
+  border-radius:8px;display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;
+}
+.logo-text{
+  font-family:'DM Serif Display',serif;
+  font-size:1.1rem;color:var(--text);letter-spacing:0.02em;
+}
+.logo-text span{font-family:'Noto Sans SC',sans-serif;font-size:0.65rem;color:var(--muted);display:block;font-weight:300;letter-spacing:0.1em;margin-top:-3px}
+.nav-links{display:flex;gap:1.6rem;list-style:none}
+.nav-links a{font-size:0.82rem;color:var(--muted);text-decoration:none;transition:color 0.2s}
+.nav-links a:hover{color:var(--blue)}
+.nav-cta{
+  background:var(--blue);color:white;
+  padding:0.4rem 1.2rem;border-radius:2rem;
+  font-size:0.82rem;font-weight:700;text-decoration:none;
+  transition:all 0.2s;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--blue-d)}
+
+/* ── HERO ── */
+.hero{
+  position:relative;
+  background:linear-gradient(160deg,var(--blue-l) 0%,var(--sky) 60%,var(--green-l) 100%);
+  overflow:hidden;
+  padding:5rem 1.5rem 6rem;
+}
+.hero-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:0.4rem;
+  background:white;border:1px solid var(--border);
+  color:var(--blue);font-size:0.78rem;letter-spacing:0.08em;
+  padding:0.3rem 0.9rem;border-radius:2rem;margin-bottom:1.5rem;
+  box-shadow:0 2px 8px rgba(58,143,168,0.1);
+}
+.hero-badge::before{content:'✓';background:var(--green);color:white;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:700}
+h1.hero-h1{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(2rem,4.5vw,3.2rem);
+  line-height:1.2;color:var(--text);margin-bottom:1rem;
+}
+h1.hero-h1 em{color:var(--blue);font-style:italic}
+.hero-desc{font-size:0.93rem;color:var(--muted);margin-bottom:2rem;max-width:420px;line-height:1.85}
+.hero-actions{display:flex;gap:0.8rem;flex-wrap:wrap}
+.btn-blue{
+  background:var(--blue);color:white;
+  padding:0.8rem 1.8rem;border-radius:2rem;
+  font-size:0.9rem;font-weight:700;text-decoration:none;
+  transition:all 0.2s;display:inline-flex;align-items:center;gap:0.45rem;
+}
+.btn-blue:hover{background:var(--blue-d);transform:translateY(-2px);box-shadow:0 6px 20px rgba(58,143,168,0.3)}
+.btn-outline{
+  border:1.5px solid var(--blue);color:var(--blue);
+  padding:0.8rem 1.8rem;border-radius:2rem;
+  font-size:0.9rem;font-weight:700;text-decoration:none;
+  transition:all 0.2s;background:white;display:inline-flex;align-items:center;gap:0.45rem;
+}
+.btn-outline:hover{background:var(--blue-l)}
+/* Hero 快捷信息卡 */
+.hero-trust{
+  background:white;border-radius:1.5rem;padding:1.8rem;
+  box-shadow:0 8px 32px rgba(58,143,168,0.12);
+  border:1px solid var(--border);
+}
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.2rem}
+.trust-item{
+  background:var(--blue-l);border-radius:1rem;
+  padding:1rem;text-align:center;
+}
+.trust-num{font-family:'DM Serif Display',serif;font-size:1.8rem;color:var(--blue);line-height:1}
+.trust-label{font-size:0.74rem;color:var(--muted);margin-top:0.3rem}
+.trust-cta{
+  background:var(--blue);color:white;
+  border-radius:0.8rem;padding:1rem;
+  text-align:center;font-size:0.88rem;font-weight:700;
+  text-decoration:none;display:block;transition:background 0.2s;
+}
+.trust-cta:hover{background:var(--blue-d)}
+.trust-note{font-size:0.75rem;color:var(--muted);text-align:center;margin-top:0.6rem}
+
+/* ── SECTION ── */
+section{padding:4.5rem 1.5rem;position:relative}
+.container{max-width:1100px;margin:0 auto}
+.sec-chip{
+  display:inline-block;
+  background:var(--sky);border:1px solid var(--sky-d);
+  color:var(--blue);font-size:0.74rem;letter-spacing:0.1em;
+  padding:0.2rem 0.8rem;border-radius:1rem;margin-bottom:0.7rem;font-weight:500;
+}
+.sec-title{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(1.5rem,3vw,2rem);
+  color:var(--text);margin-bottom:0.6rem;line-height:1.2;
+}
+.sec-desc{font-size:0.88rem;color:var(--muted);max-width:520px;margin-bottom:2.5rem}
+
+/* ── BEFORE/AFTER ── */
+#beforeafter{background:var(--white)}
+.ba-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+.ba-card{
+  border-radius:1.2rem;overflow:hidden;border:1px solid var(--border);
+  background:white;
+}
+.ba-imgs{display:grid;grid-template-columns:1fr 1fr;position:relative}
+.ba-img{height:200px;position:relative;overflow:hidden}
+.ba-img svg{width:100%;height:100%;display:block}
+.ba-divider{
+  position:absolute;top:0;bottom:0;left:50%;
+  width:2px;background:white;z-index:2;
+}
+.ba-divider::after{
+  content:'↔';
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  background:white;color:var(--blue);
+  width:28px;height:28px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.8rem;border:1px solid var(--border);
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+.ba-tag{
+  position:absolute;bottom:8px;
+  font-size:0.68rem;font-weight:700;
+  padding:0.2rem 0.6rem;border-radius:1rem;
+}
+.ba-tag.before{left:8px;background:rgba(232,162,58,0.9);color:white}
+.ba-tag.after{right:8px;background:rgba(76,175,130,0.9);color:white}
+.ba-info{padding:1rem 1.2rem}
+.ba-type{font-size:0.88rem;font-weight:700;color:var(--text);margin-bottom:0.2rem}
+.ba-detail{font-size:0.78rem;color:var(--muted)}
+
+/* ── SERVICES ── */
+#services{background:var(--blue-l)}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.svc-card{
+  background:white;border:1px solid var(--border);
+  border-radius:1.2rem;padding:1.5rem;
+  transition:all 0.25s;position:relative;overflow:hidden;
+}
+.svc-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--blue),var(--green));
+  transform:scaleX(0);transform-origin:left;transition:transform 0.3s;
+}
+.svc-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(58,143,168,0.12)}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-ico{
+  width:46px;height:46px;border-radius:10px;
+  background:var(--sky);display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;margin-bottom:1rem;
+}
+.svc-name{font-size:0.95rem;font-weight:700;color:var(--text);margin-bottom:0.3rem}
+.svc-desc{font-size:0.82rem;color:var(--muted);line-height:1.75;margin-bottom:0.8rem}
+.svc-price{
+  font-family:'DM Serif Display',serif;
+  font-size:1.25rem;color:var(--blue);
+}
+.svc-price small{font-family:'Noto Sans SC',sans-serif;font-size:0.75rem;color:var(--muted);font-weight:400}
+.svc-time{font-size:0.74rem;color:var(--muted);margin-top:0.1rem}
+.svc-highlight{
+  background:var(--green-l);border-color:rgba(76,175,130,0.3);
+}
+.svc-highlight .svc-ico{background:var(--green-l)}
+
+/* ── WHY US ── */
+#why{background:var(--white)}
+.why-layout{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.why-visual{
+  border-radius:1.5rem;overflow:hidden;
+  border:1px solid var(--border);
+  background:var(--sky);height:380px;
+  position:relative;display:flex;align-items:center;justify-content:center;
+}
+.why-visual svg{width:100%;height:100%;display:block}
+.why-points{display:flex;flex-direction:column;gap:1.2rem}
+.wp{
+  display:flex;align-items:flex-start;gap:1rem;
+  background:var(--blue-l);border-radius:1rem;
+  padding:1.1rem 1.2rem;border:1px solid var(--border);
+  transition:border-color 0.2s;
+}
+.wp:hover{border-color:var(--blue)}
+.wp-icon{
+  width:36px;height:36px;border-radius:8px;
+  background:var(--blue);color:white;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1rem;flex-shrink:0;
+}
+.wp-title{font-size:0.9rem;font-weight:700;color:var(--text);margin-bottom:0.2rem}
+.wp-desc{font-size:0.8rem;color:var(--muted);line-height:1.7}
+
+/* ── PROCESS ── */
+#process{background:var(--sky)}
+.proc-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;position:relative}
+.proc-steps::before{
+  content:'';position:absolute;
+  top:28px;left:calc(12.5% + 14px);right:calc(12.5% + 14px);
+  height:2px;
+  background:repeating-linear-gradient(90deg,var(--blue) 0,var(--blue) 8px,transparent 8px,transparent 16px);
+}
+.pstep{display:flex;flex-direction:column;align-items:center;text-align:center}
+.pstep-dot{
+  width:56px;height:56px;border-radius:50%;
+  background:white;border:2px solid var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'DM Serif Display',serif;font-size:1.4rem;color:var(--blue);
+  position:relative;z-index:1;margin-bottom:1rem;
+  box-shadow:0 4px 12px rgba(58,143,168,0.15);
+}
+.pstep-title{font-size:0.88rem;font-weight:700;color:var(--text);margin-bottom:0.3rem}
+.pstep-desc{font-size:0.78rem;color:var(--muted);line-height:1.7}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--white)}
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.rv-card{
+  background:var(--blue-l);border:1px solid var(--border);
+  border-radius:1.2rem;padding:1.5rem;
+}
+.rv-stars{color:var(--warn);font-size:0.88rem;letter-spacing:0.08em;margin-bottom:0.7rem}
+.rv-text{font-size:0.87rem;color:var(--text);line-height:1.82;margin-bottom:1rem}
+.rv-foot{display:flex;justify-content:space-between;align-items:center}
+.rv-author{font-size:0.8rem;font-weight:700;color:var(--blue)}
+.rv-service{
+  font-size:0.72rem;background:white;
+  border:1px solid var(--border);color:var(--muted);
+  padding:0.15rem 0.6rem;border-radius:1rem;
+}
+
+/* ── AREA ── */
+#area{background:var(--green-l)}
+.area-content{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:start}
+.area-map-wrap{
+  border-radius:1.2rem;overflow:hidden;
+  border:1px solid rgba(76,175,130,0.3);
+}
+.area-map-wrap svg{width:100%;display:block}
+.area-tags{display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:1.5rem}
+.area-tag{
+  background:white;border:1px solid rgba(76,175,130,0.4);
+  color:var(--text);font-size:0.82rem;
+  padding:0.35rem 0.9rem;border-radius:2rem;
+  display:flex;align-items:center;gap:0.35rem;
+}
+.area-tag.hot{background:var(--green-l);border-color:var(--green);color:var(--green)}
+.area-note{
+  background:white;border-radius:0.8rem;
+  border:1px solid rgba(76,175,130,0.3);
+  padding:1rem 1.2rem;font-size:0.82rem;color:var(--muted);line-height:1.75;
+}
+
+/* ── FAQ ── */
+#faq{background:var(--white)}
+.faq-list{max-width:780px;display:flex;flex-direction:column;gap:0.8rem}
+.faq-item{
+  border:1px solid var(--border);border-radius:1rem;
+  overflow:hidden;cursor:pointer;background:white;
+  transition:border-color 0.2s;
+}
+.faq-item:hover,.faq-item.open{border-color:var(--blue)}
+.faq-q{
+  padding:1rem 1.2rem;font-size:0.9rem;font-weight:700;color:var(--text);
+  display:flex;justify-content:space-between;align-items:center;gap:0.5rem;
+  user-select:none;
+}
+.faq-ico{
+  width:24px;height:24px;border-radius:50%;
+  background:var(--sky);color:var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.85rem;flex-shrink:0;transition:transform 0.25s;
+}
+.faq-item.open .faq-ico{transform:rotate(45deg);background:var(--blue);color:white}
+.faq-a{
+  padding:0 1.2rem 1rem;font-size:0.84rem;color:var(--muted);
+  line-height:1.82;display:none;
+}
+.faq-item.open .faq-a{display:block}
+
+/* ── CTA ── */
+#cta{
+  background:var(--blue);position:relative;overflow:hidden;
+}
+#cta::before{
+  content:'';position:absolute;
+  width:400px;height:400px;border-radius:50%;
+  background:rgba(255,255,255,0.05);
+  top:-100px;right:-80px;
+}
+#cta::after{
+  content:'';position:absolute;
+  width:200px;height:200px;border-radius:50%;
+  background:rgba(255,255,255,0.06);
+  bottom:-60px;left:5%;
+}
+.cta-inner{max-width:700px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-title{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(1.6rem,3.5vw,2.4rem);
+  color:white;margin-bottom:0.6rem;
+}
+.cta-sub{color:rgba(255,255,255,0.78);font-size:0.9rem;margin-bottom:2.5rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:0.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.cta-btn{
+  background:white;color:var(--blue);
+  padding:0.9rem 2rem;border-radius:2rem;
+  font-size:0.92rem;font-weight:700;text-decoration:none;
+  display:inline-flex;align-items:center;gap:0.5rem;
+  transition:all 0.2s;
+}
+.cta-btn:hover{background:var(--blue-l);transform:translateY(-2px)}
+.cta-btn.ghost{background:transparent;color:white;border:1.5px solid rgba(255,255,255,0.5)}
+.cta-btn.ghost:hover{background:rgba(255,255,255,0.1);border-color:white}
+.cta-note{font-size:0.78rem;color:rgba(255,255,255,0.55)}
+
+/* ── FOOTER ── */
+footer{
+  background:var(--text);color:rgba(255,255,255,0.45);
+  text-align:center;padding:2rem 1.5rem;font-size:0.8rem;
+}
+footer strong{color:rgba(255,255,255,0.75)}
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav{padding:0 1rem}
+  .nav-links{display:none}
+  .hero-inner{grid-template-columns:1fr;padding:0}
+  .hero{padding:4rem 1.2rem 5rem}
+  .why-layout{grid-template-columns:1fr}
+  .why-visual{height:240px}
+  .proc-steps{grid-template-columns:1fr 1fr}
+  .proc-steps::before{display:none}
+  .area-content{grid-template-columns:1fr}
+  section{padding:3.5rem 1.2rem}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">🧹</div>
+    <div class="logo-text">
+      净洁生活
+      <span>CLEAN LIFE · 东京华人保洁</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#beforeafter">效果对比</a></li>
+    <li><a href="#services">服务价格</a></li>
+    <li><a href="#why">为什么选我们</a></li>
+    <li><a href="#reviews">客户评价</a></li>
+    <li><a href="#faq">常见问题</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">📞 立即咨询</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wave-bg">
+    <svg viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,60 C360,110 720,10 1080,70 C1260,100 1380,50 1440,60 L1440,120 L0,120Z" fill="rgba(255,255,255,0.25)"/>
+      <path d="M0,80 C300,40 600,100 900,65 C1100,40 1300,90 1440,75 L1440,120 L0,120Z" fill="rgba(255,255,255,0.15)"/>
+    </svg>
+  </div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">东京 23 区全覆盖 · 当天可联系</div>
+      <h1 class="hero-h1">
+        搬出去之前<br>
+        让房间<em>焕然一新</em>
+      </h1>
+      <p class="hero-desc">华人师傅，中文沟通，不用担心语言不通。退租清扫、入住前打扫、家庭日常保洁，价格透明，做完满意再付款。</p>
+      <div class="hero-actions">
+        <a href="https://line.me/ti/p/XXXXXXXX" class="btn-blue">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 免费询价
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接打电话
+        </a>
+      </div>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-num">400+</div>
+          <div class="trust-label">累计服务次数</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">4.9★</div>
+          <div class="trust-label">客户综合评分</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">当天</div>
+          <div class="trust-label">可联系可预约</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-num">0</div>
+          <div class="trust-label">隐藏收费</div>
+        </div>
+      </div>
+      <a href="#cta" class="trust-cta">🧹 立即获取免费报价</a>
+      <p class="trust-note">通常 30 分钟内回复 · 微信 / LINE / 电话均可</p>
+    </div>
+  </div>
+</div>
+
+<!-- BEFORE / AFTER -->
+<section id="beforeafter">
+  <div class="container">
+    <span class="sec-chip">BEFORE / AFTER · 效果对比</span>
+    <h2 class="sec-title">真实案例，看得见的差别</h2>
+    <p class="sec-desc">以下均为真实清洁前后对比，图片可在 LINE 获取更多。</p>
+    <div class="ba-grid">
+
+      <!-- 案例 1 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-img">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#C8BFB0"/>
+              <!-- 地板 -->
+              <rect x="0" y="155" width="200" height="45" fill="#B8AD9E"/>
+              <line x1="0" y1="155" x2="200" y2="155" stroke="#A89D8E" stroke-width="1"/>
+              <!-- 墙壁污渍 -->
+              <ellipse cx="50" cy="60" rx="22" ry="14" fill="#A89880" opacity="0.5"/>
+              <ellipse cx="160" cy="40" rx="15" ry="9" fill="#A89880" opacity="0.4"/>
+              <ellipse cx="130" cy="110" rx="18" ry="10" fill="#A89880" opacity="0.35"/>
+              <!-- 散落纸箱 -->
+              <rect x="10" y="110" width="50" height="42" rx="3" fill="#C4A870"/>
+              <rect x="14" y="114" width="42" height="34" rx="2" fill="#D4B880" opacity="0.8"/>
+              <line x1="10" y1="131" x2="60" y2="131" stroke="#B49860" stroke-width="1.5"/>
+              <!-- 另一箱子 -->
+              <rect x="68" y="125" width="38" height="28" rx="3" fill="#C4A870" opacity="0.9"/>
+              <line x1="68" y1="139" x2="106" y2="139" stroke="#B49860" stroke-width="1.2"/>
+              <!-- 垃圾袋 -->
+              <ellipse cx="155" cy="148" rx="28" ry="20" fill="#9A9A8A"/>
+              <path d="M135,140 Q155,120 175,140" stroke="#8A8A7A" stroke-width="1.5" fill="none"/>
+              <!-- 灰尘线条 -->
+              <line x1="0" y1="155" x2="200" y2="155" stroke="#9A8878" stroke-width="2" stroke-dasharray="4,3" opacity="0.6"/>
+              <!-- 破损标记 -->
+              <path d="M90,50 L100,65 L85,63Z" fill="#C08060" opacity="0.5"/>
+            </svg>
+            <span class="ba-tag before">清洁前</span>
+          </div>
+          <div class="ba-divider"></div>
+          <div class="ba-img">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#F0FAF7"/>
+              <!-- 地板 -->
+              <rect x="0" y="155" width="200" height="45" fill="#E0F4EE"/>
+              <line x1="0" y1="155" x2="200" y2="155" stroke="#B0DDD0" stroke-width="1"/>
+              <!-- 光泽地板纹 -->
+              <line x1="0" y1="165" x2="200" y2="165" stroke="#C8EEE6" stroke-width="0.7" opacity="0.6"/>
+              <line x1="0" y1="178" x2="200" y2="178" stroke="#C8EEE6" stroke-width="0.7" opacity="0.6"/>
+              <!-- 墙壁干净 -->
+              <rect x="0" y="0" width="200" height="155" fill="#F0FAF7"/>
+              <!-- 窗户 -->
+              <rect x="110" y="20" width="72" height="55" rx="4" fill="#D8F0FC" opacity="0.9"/>
+              <rect x="110" y="20" width="72" height="55" rx="4" fill="none" stroke="#A0D4E8" stroke-width="1.5"/>
+              <line x1="146" y1="20" x2="146" y2="75" stroke="#A0D4E8" stroke-width="1"/>
+              <line x1="110" y1="47" x2="182" y2="47" stroke="#A0D4E8" stroke-width="1"/>
+              <!-- 光线 -->
+              <path d="M182,20 L200,0 L200,80 L182,75Z" fill="#FFF8E0" opacity="0.25"/>
+              <!-- 整洁地板反光 -->
+              <ellipse cx="100" cy="165" rx="80" ry="8" fill="white" opacity="0.3"/>
+              <!-- 绿色植物 -->
+              <rect x="15" y="120" width="14" height="30" rx="2" fill="#8BAA60" opacity="0.6"/>
+              <ellipse cx="22" cy="118" rx="18" ry="14" fill="#7AAA50"/>
+              <ellipse cx="14" cy="124" rx="12" ry="9" fill="#8BBB60"/>
+              <ellipse cx="32" cy="122" rx="11" ry="8" fill="#6A9A44"/>
+              <!-- 完成标志 -->
+              <circle cx="170" cy="30" r="14" fill="#4CAF82" opacity="0.9"/>
+              <polyline points="163,30 168,36 178,23" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="ba-tag after">清洁后</span>
+          </div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-type">🚪 退租还原清扫 · 1LDK</div>
+          <div class="ba-detail">世田谷区 · 约 4 小时 · 2 名师傅</div>
+        </div>
+      </div>
+
+      <!-- 案例 2 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-img">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#C0C0B8"/>
+              <!-- 瓷砖背景 -->
+              <rect x="0" y="0" width="200" height="200" fill="#C8C4BC"/>
+              <g stroke="#B0ACA4" stroke-width="0.8" opacity="0.6">
+                <line x1="0" y1="40" x2="200" y2="40"/><line x1="0" y1="80" x2="200" y2="80"/>
+                <line x1="0" y1="120" x2="200" y2="120"/><line x1="0" y1="160" x2="200" y2="160"/>
+                <line x1="50" y1="0" x2="50" y2="200"/><line x1="100" y1="0" x2="100" y2="200"/>
+                <line x1="150" y1="0" x2="150" y2="200"/>
+              </g>
+              <!-- 霉斑 -->
+              <circle cx="30" cy="35" r="12" fill="#6A6A5A" opacity="0.45"/>
+              <circle cx="40" cy="28" r="7" fill="#6A6A5A" opacity="0.35"/>
+              <circle cx="170" cy="78" r="10" fill="#6A6A5A" opacity="0.4"/>
+              <circle cx="160" cy="88" r="6" fill="#6A6A5A" opacity="0.3"/>
+              <circle cx="85" cy="155" r="9" fill="#6A6A5A" opacity="0.38"/>
+              <!-- 水垢浴缸 -->
+              <rect x="25" y="95" width="150" height="70" rx="8" fill="#B0A898"/>
+              <rect x="30" y="100" width="140" height="60" rx="6" fill="#C0B8A8" opacity="0.7"/>
+              <!-- 水垢圈 -->
+              <ellipse cx="100" cy="130" rx="55" ry="22" fill="none" stroke="#8A8070" stroke-width="2.5" opacity="0.6"/>
+              <ellipse cx="100" cy="130" rx="40" ry="15" fill="none" stroke="#8A8070" stroke-width="1.5" opacity="0.4"/>
+              <!-- 锈迹 -->
+              <ellipse cx="100" cy="96" rx="6" ry="4" fill="#B06040" opacity="0.5"/>
+              <rect x="97" y="96" width="6" height="15" fill="#B06040" opacity="0.3"/>
+            </svg>
+            <span class="ba-tag before">清洁前</span>
+          </div>
+          <div class="ba-divider"></div>
+          <div class="ba-img">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#EAF6FC"/>
+              <!-- 干净瓷砖 -->
+              <g stroke="#C8E8F4" stroke-width="0.8" opacity="0.7">
+                <line x1="0" y1="40" x2="200" y2="40"/><line x1="0" y1="80" x2="200" y2="80"/>
+                <line x1="0" y1="120" x2="200" y2="120"/><line x1="0" y1="160" x2="200" y2="160"/>
+                <line x1="50" y1="0" x2="50" y2="200"/><line x1="100" y1="0" x2="100" y2="200"/>
+                <line x1="150" y1="0" x2="150" y2="200"/>
+              </g>
+              <!-- 光泽感 -->
+              <rect x="0" y="0" width="200" height="200" fill="url(#gloss)" opacity="0.12"/>
+              <defs>
+                <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="white"/>
+                  <stop offset="100%" stop-color="transparent"/>
+                </linearGradient>
+              </defs>
+              <!-- 干净浴缸 -->
+              <rect x="25" y="95" width="150" height="70" rx="8" fill="#C8E8F8"/>
+              <rect x="30" y="100" width="140" height="60" rx="6" fill="#DCF4FF" opacity="0.8"/>
+              <!-- 水面反光 -->
+              <ellipse cx="100" cy="130" rx="55" ry="18" fill="#B8E4F8" opacity="0.6"/>
+              <ellipse cx="85" cy="125" rx="25" ry="6" fill="white" opacity="0.3"/>
+              <!-- 水龙头 -->
+              <rect x="94" y="88" width="12" height="10" rx="2" fill="#A8C8D8"/>
+              <rect x="90" y="95" width="20" height="5" rx="2" fill="#98B8C8"/>
+              <!-- 完成标志 -->
+              <circle cx="170" cy="30" r="14" fill="#3A8FA8" opacity="0.9"/>
+              <polyline points="163,30 168,36 178,23" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="ba-tag after">清洁后</span>
+          </div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-type">🛁 浴室深度清洁</div>
+          <div class="ba-detail">新宿区 · 约 2 小时 · 水垢去除+防霉处理</div>
+        </div>
+      </div>
+
+      <!-- 案例 3 -->
+      <div class="ba-card">
+        <div class="ba-imgs">
+          <div class="ba-img">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#C4B8A0"/>
+              <!-- 橱柜背景 -->
+              <rect x="0" y="0" width="200" height="90" fill="#B8A888"/>
+              <rect x="0" y="90" width="200" height="110" fill="#C8B89A"/>
+              <!-- 橱柜门 -->
+              <rect x="5" y="5" width="88" height="80" rx="3" fill="#C4B090" stroke="#A89068" stroke-width="1"/>
+              <rect x="107" y="5" width="88" height="80" rx="3" fill="#C4B090" stroke="#A89068" stroke-width="1"/>
+              <circle cx="89" cy="45" r="4" fill="#887850"/>
+              <circle cx="111" cy="45" r="4" fill="#887850"/>
+              <!-- 台面 -->
+              <rect x="0" y="85" width="200" height="20" fill="#A89878"/>
+              <!-- 油污 -->
+              <ellipse cx="60" cy="93" rx="30" ry="8" fill="#806040" opacity="0.55"/>
+              <ellipse cx="130" cy="89" rx="20" ry="6" fill="#806040" opacity="0.45"/>
+              <ellipse cx="170" cy="96" rx="15" ry="5" fill="#806040" opacity="0.4"/>
+              <!-- 灶台 -->
+              <rect x="25" y="103" width="150" height="55" rx="4" fill="#B0A080"/>
+              <!-- 灶眼（脏）-->
+              <circle cx="75" cy="130" r="22" fill="#908060" opacity="0.9"/>
+              <circle cx="75" cy="130" r="14" fill="#705840" opacity="0.8"/>
+              <circle cx="125" cy="130" r="22" fill="#908060" opacity="0.9"/>
+              <circle cx="125" cy="130" r="14" fill="#705840" opacity="0.8"/>
+              <!-- 油垢积累 -->
+              <ellipse cx="100" cy="160" rx="60" ry="5" fill="#604830" opacity="0.4"/>
+            </svg>
+            <span class="ba-tag before">清洁前</span>
+          </div>
+          <div class="ba-divider"></div>
+          <div class="ba-img">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#EEF8F2"/>
+              <!-- 橱柜背景 -->
+              <rect x="0" y="0" width="200" height="90" fill="#E0F2EA"/>
+              <rect x="0" y="90" width="200" height="110" fill="#EAF8F2"/>
+              <!-- 橱柜门（干净） -->
+              <rect x="5" y="5" width="88" height="80" rx="3" fill="#D8F0E4" stroke="#A0D8B8" stroke-width="1"/>
+              <rect x="107" y="5" width="88" height="80" rx="3" fill="#D8F0E4" stroke="#A0D8B8" stroke-width="1"/>
+              <!-- 光泽反射 -->
+              <rect x="8" y="8" width="30" height="20" rx="2" fill="white" opacity="0.25"/>
+              <rect x="110" y="8" width="30" height="20" rx="2" fill="white" opacity="0.25"/>
+              <circle cx="89" cy="45" r="4" fill="#5A9878"/>
+              <circle cx="111" cy="45" r="4" fill="#5A9878"/>
+              <!-- 干净台面 -->
+              <rect x="0" y="85" width="200" height="20" fill="#C0E8D4"/>
+              <rect x="0" y="85" width="200" height="4" fill="white" opacity="0.3"/>
+              <!-- 灶台 -->
+              <rect x="25" y="103" width="150" height="55" rx="4" fill="#D0EEE0"/>
+              <!-- 灶眼（干净） -->
+              <circle cx="75" cy="130" r="22" fill="#B8E0CC" opacity="0.9"/>
+              <circle cx="75" cy="130" r="14" fill="#90C8AE" opacity="0.7"/>
+              <circle cx="75" cy="130" r="6" fill="#5A9878" opacity="0.5"/>
+              <circle cx="125" cy="130" r="22" fill="#B8E0CC" opacity="0.9"/>
+              <circle cx="125" cy="130" r="14" fill="#90C8AE" opacity="0.7"/>
+              <circle cx="125" cy="130" r="6" fill="#5A9878" opacity="0.5"/>
+              <!-- 完成标志 -->
+              <circle cx="170" cy="30" r="14" fill="#4CAF82" opacity="0.9"/>
+              <polyline points="163,30 168,36 178,23" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="ba-tag after">清洁后</span>
+          </div>
+        </div>
+        <div class="ba-info">
+          <div class="ba-type">🏠 入住前全屋打扫</div>
+          <div class="ba-detail">杉并区 · 约 3 小时 · 含厨房油污处理</div>
+        </div>
+      </div>
+
+    </div>
+    <p style="font-size:0.8rem;color:var(--muted);margin-top:1.5rem;text-align:center">
+      ※ 替换为真实前后对比照片，效果最佳。可联系 LINE 发送实际案例图片。
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <span class="sec-chip">SERVICES · 服务项目</span>
+    <h2 class="sec-title">我们能帮您做什么</h2>
+    <p class="sec-desc">报价前免费沟通，确认后才收费，做完满意再付款。</p>
+    <div class="svc-grid">
+      <div class="svc-card svc-highlight">
+        <div class="svc-ico">🚪</div>
+        <div class="svc-name">退租还原清扫</div>
+        <p class="svc-desc">退租前全屋深度打扫，油污、水垢、霉斑一并处理。熟悉日本房东验收标准，帮您顺利退押金。</p>
+        <div class="svc-price">¥15,000 <small>起（1K）</small></div>
+        <div class="svc-time">约 2–4 小时</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🏠</div>
+        <div class="svc-name">入住前全屋清洁</div>
+        <p class="svc-desc">搬入新家前的深度打扫，让您从第一天就住得舒心。灶台、浴室、窗户、角落全面清洁。</p>
+        <div class="svc-price">¥12,000 <small>起（1K）</small></div>
+        <div class="svc-time">约 2–3 小时</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🔄</div>
+        <div class="svc-name">家庭定期保洁</div>
+        <p class="svc-desc">每周或每两周上门，维持家居整洁。可根据需求定制清洁范围，长期客户有优惠。</p>
+        <div class="svc-price">¥8,000 <small>起/次</small></div>
+        <div class="svc-time">约 2 小时</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🛁</div>
+        <div class="svc-name">浴室深度清洁</div>
+        <p class="svc-desc">专攻水垢、霉斑、皂垢，使用专业清洁剂，浴缸、地板、排水沟彻底处理，焕然如新。</p>
+        <div class="svc-price">¥5,000 <small>起</small></div>
+        <div class="svc-time">约 1–2 小时</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🍳</div>
+        <div class="svc-name">厨房油污处理</div>
+        <p class="svc-desc">灶台、抽油烟机、烤箱、灶具周边，专业去油污。多年油垢也能轻松搞定。</p>
+        <div class="svc-price">¥4,500 <small>起</small></div>
+        <div class="svc-time">约 1–2 小时</div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-ico">🪟</div>
+        <div class="svc-name">窗户/窗框清洁</div>
+        <p class="svc-desc">玻璃擦拭、窗框除尘、纱窗清洗，高处窗户也可处理，透光度恢复如新。</p>
+        <div class="svc-price">¥3,000 <small>起</small></div>
+        <div class="svc-time">约 1 小时</div>
+      </div>
+    </div>
+    <div style="background:white;border:1px solid var(--border);border-radius:1rem;padding:1.2rem 1.5rem;margin-top:1.5rem;font-size:0.84rem;color:var(--muted)">
+      💡 <strong style="color:var(--text)">报价说明：</strong>以上为参考价格，实际报价根据房型大小、污染程度、所需时间而定。建议发照片给我们，5分钟内给出准确报价，没有任何隐藏收费。
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="container">
+    <span class="sec-chip">WHY US · 为什么选我们</span>
+    <h2 class="sec-title">华人做事，华人放心</h2>
+    <p class="sec-desc">不是最便宜的，但是最让人安心的。</p>
+    <div class="why-layout">
+      <div class="why-visual">
+        <svg viewBox="0 0 440 380" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="roomGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#E8F6FC"/>
+              <stop offset="100%" stop-color="#D0EEF8"/>
+            </linearGradient>
+            <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#D8F0E8"/>
+              <stop offset="100%" stop-color="#C0E4D8"/>
+            </linearGradient>
+          </defs>
+          <!-- 房间背景 -->
+          <rect width="440" height="380" fill="url(#roomGrad)"/>
+          <!-- 地板 -->
+          <rect x="0" y="280" width="440" height="100" fill="url(#floorGrad)"/>
+          <line x1="0" y1="280" x2="440" y2="280" stroke="#A0D4C0" stroke-width="1.5"/>
+          <!-- 地板木纹 -->
+          <g stroke="#B8E0CC" stroke-width="0.8" opacity="0.6">
+            <line x1="0" y1="300" x2="440" y2="300"/>
+            <line x1="0" y1="320" x2="440" y2="320"/>
+            <line x1="0" y1="340" x2="440" y2="340"/>
+            <line x1="0" y1="360" x2="440" y2="360"/>
+            <line x1="110" y1="280" x2="110" y2="380"/>
+            <line x1="220" y1="280" x2="220" y2="380"/>
+            <line x1="330" y1="280" x2="330" y2="380"/>
+          </g>
+          <!-- 窗户 -->
+          <rect x="280" y="40" width="130" height="110" rx="6" fill="#C8ECF8" opacity="0.8"/>
+          <rect x="280" y="40" width="130" height="110" rx="6" fill="none" stroke="#90C8E0" stroke-width="2"/>
+          <line x1="345" y1="40" x2="345" y2="150" stroke="#90C8E0" stroke-width="1.5"/>
+          <line x1="280" y1="95" x2="410" y2="95" stroke="#90C8E0" stroke-width="1.5"/>
+          <!-- 阳光 -->
+          <path d="M410,40 L440,0 L440,160 L410,150Z" fill="#FFF8D8" opacity="0.2"/>
+          <!-- 清洁工具车 -->
+          <rect x="30" y="200" width="80" height="75" rx="6" fill="#3A8FA8" opacity="0.85"/>
+          <rect x="36" y="206" width="68" height="63" rx="4" fill="#4AA8C4" opacity="0.7"/>
+          <!-- 工具格 -->
+          <rect x="40" y="212" width="28" height="20" rx="3" fill="#C8EEF8" opacity="0.9"/>
+          <rect x="74" y="212" width="24" height="20" rx="3" fill="#A8E0F0" opacity="0.9"/>
+          <rect x="40" y="238" width="58" height="24" rx="3" fill="#B8E8F8" opacity="0.8"/>
+          <!-- 轮子 -->
+          <circle cx="50" cy="278" r="8" fill="#2A6F84"/>
+          <circle cx="50" cy="278" r="4" fill="#3A8FA8"/>
+          <circle cx="100" cy="278" r="8" fill="#2A6F84"/>
+          <circle cx="100" cy="278" r="4" fill="#3A8FA8"/>
+          <!-- 拖把 -->
+          <rect x="148" y="120" width="8" height="160" rx="4" fill="#3A8FA8" opacity="0.9"/>
+          <ellipse cx="152" cy="280" rx="28" ry="8" fill="#90C8D8" opacity="0.7"/>
+          <ellipse cx="152" cy="280" rx="18" ry="5" fill="#B8E4F0" opacity="0.6"/>
+          <!-- 水桶 -->
+          <path d="M195,240 L215,240 L220,280 L190,280Z" fill="#4CAF82" opacity="0.85"/>
+          <ellipse cx="205" cy="240" rx="13" ry="5" fill="#6AC898" opacity="0.9"/>
+          <path d="M195,245 Q205,250 215,245" stroke="#3A9868" stroke-width="1.5" fill="none"/>
+          <!-- 提手 -->
+          <path d="M196,240 Q205,228 214,240" stroke="#3A9868" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- 泡泡 -->
+          <circle cx="250" cy="170" r="18" fill="white" opacity="0.5" stroke="#90D8F0" stroke-width="1"/>
+          <circle cx="250" cy="170" r="10" fill="white" opacity="0.3"/>
+          <circle cx="300" cy="140" r="12" fill="white" opacity="0.4" stroke="#90D8F0" stroke-width="1"/>
+          <circle cx="330" cy="195" r="8" fill="white" opacity="0.35" stroke="#90D8F0" stroke-width="0.8"/>
+          <!-- 星星光泽 -->
+          <path d="M370,60 L373,68 L381,68 L375,73 L377,81 L370,76 L363,81 L365,73 L359,68 L367,68Z" fill="#FFD84A" opacity="0.7"/>
+          <path d="M60,80 L62,86 L68,86 L63,90 L65,96 L60,92 L55,96 L57,90 L52,86 L58,86Z" fill="#FFD84A" opacity="0.55"/>
+          <!-- 完成徽章 -->
+          <circle cx="390" cy="280" r="38" fill="white" opacity="0.9" filter="drop-shadow(0 4px 8px rgba(58,143,168,0.2))"/>
+          <circle cx="390" cy="280" r="30" fill="#4CAF82" opacity="0.9"/>
+          <polyline points="376,280 386,292 406,266" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- 标注 -->
+          <rect x="0" y="345" width="440" height="35" fill="rgba(58,143,168,0.08)"/>
+          <text x="220" y="367" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" fill="#3A8FA8">↑ 替换为工作中的真实照片，信任感 +100%</text>
+        </svg>
+      </div>
+      <div class="why-points">
+        <div class="wp">
+          <div class="wp-icon">💬</div>
+          <div>
+            <div class="wp-title">中文沟通，说清楚才开始</div>
+            <p class="wp-desc">不用担心日语说不清楚。微信、LINE 全程中文，您说哪里脏、哪里要重点处理，我们完全听得懂。</p>
+          </div>
+        </div>
+        <div class="wp">
+          <div class="wp-icon">📸</div>
+          <div>
+            <div class="wp-title">发图报价，5 分钟出价</div>
+            <p class="wp-desc">不用上门评估也能报价。发几张照片过来，5 分钟内给出明确报价，没有「到了再说」的套路。</p>
+          </div>
+        </div>
+        <div class="wp">
+          <div class="wp-icon">✅</div>
+          <div>
+            <div class="wp-title">做完满意，再付款</div>
+            <p class="wp-desc">清洁完成后您检查确认，没有问题再付款。有遗漏当场补做，不满意不收钱。</p>
+          </div>
+        </div>
+        <div class="wp">
+          <div class="wp-icon">🔒</div>
+          <div>
+            <div class="wp-title">熟悉退租标准，帮您省押金</div>
+            <p class="wp-desc">深度了解日本房东验收习惯，清洁后基本无需担心扣押金问题，退租验收通过率极高。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <span class="sec-chip">FLOW · 预约流程</span>
+    <h2 class="sec-title">4 步搞定，当天可约</h2>
+    <p class="sec-desc">从联系到完工，全程中文跟进，省心省力。</p>
+    <div class="proc-steps">
+      <div class="pstep">
+        <div class="pstep-dot">1</div>
+        <div class="pstep-title">发图说需求</div>
+        <p class="pstep-desc">LINE 或微信发照片 + 告知地址，说明需要清洁的区域和程度。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">2</div>
+        <div class="pstep-title">5 分钟出报价</div>
+        <p class="pstep-desc">根据照片快速评估，给出明确报价和预计用时。无隐藏费用。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">3</div>
+        <div class="pstep-title">确认时间上门</div>
+        <p class="pstep-desc">您确认报价后约定上门时间。当天档期充足时可当天安排。</p>
+      </div>
+      <div class="pstep">
+        <div class="pstep-dot">4</div>
+        <div class="pstep-title">验收满意付款</div>
+        <p class="pstep-desc">完工后您逐一检查。满意后再付款，支持 PayPay / 现金 / 转账。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <span class="sec-chip">REVIEWS · 客户评价</span>
+    <h2 class="sec-title">他们这样说</h2>
+    <p class="sec-desc">真实评价，没有修改。</p>
+    <div class="rv-grid">
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">退租前一天临时联系，居然当天下午就来了！浴室那个水垢感觉洗了好几年的，他们两个小时搞得干干净净，房东验收一次就通过，押金全退！</p>
+        <div class="rv-foot">
+          <div class="rv-author">小明 · 世田谷区</div>
+          <span class="rv-service">退租清扫</span>
+        </div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">日语不好，跟日本清洁公司完全没法沟通，找到净洁之后完全不一样，发微信说哪里要重点打扫，师傅全都记住了，比我想象的细心多了。</p>
+        <div class="rv-foot">
+          <div class="rv-author">晓雨 · 新宿区</div>
+          <span class="rv-service">全屋清洁</span>
+        </div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">厨房的抽油烟机和灶台，我自己洗了半年都没搞定的油垢，他们用了不到一个小时，看着就像新的一样。价格也合理，比日本家政便宜。</p>
+        <div class="rv-foot">
+          <div class="rv-author">大伟 · 杉并区</div>
+          <span class="rv-service">厨房深洁</span>
+        </div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">每两周来一次，已经合作半年了。家里一直保持干净，妈妈从国内过来住说比她家还干净。固定预约特别方便，发个消息就搞定。</p>
+        <div class="rv-foot">
+          <div class="rv-author">安妮 · 港区</div>
+          <span class="rv-service">定期保洁</span>
+        </div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">入住新家前请他们来打扫了一遍，前房客留下的污渍都清掉了。就是档期有点紧，建议至少提前两天预约，别像我这样临时联系有点赶。</p>
+        <div class="rv-foot">
+          <div class="rv-author">阿珍 · 文京区</div>
+          <span class="rv-service">入住前清洁</span>
+        </div>
+      </div>
+      <div class="rv-card">
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">浴室发霉好几个月了，自己喷了各种除霉剂都没用。他们来了之后先评估说了用什么方法，做完真的很干净。报价前就说清楚了，没有加收。</p>
+        <div class="rv-foot">
+          <div class="rv-author">李太太 · 渋谷区</div>
+          <span class="rv-service">浴室深洁</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section id="area">
+  <div class="container">
+    <span class="sec-chip">AREA · 服务范围</span>
+    <h2 class="sec-title">东京 23 区，全部可以来</h2>
+    <p class="sec-desc">以下为重点服务区域，其他区域请联系确认，一般都可以安排。</p>
+    <div class="area-content">
+      <div class="area-map-wrap">
+        <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="340" fill="#EDF7F2"/>
+          <!-- 河流 -->
+          <path d="M240,10 Q248,70 244,130 Q240,190 248,250 Q256,310 252,340" stroke="#C2DDE8" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <!-- 区块 -->
+          <rect x="100" y="120" width="80" height="55" rx="8" fill="#B0D8C8" stroke="#4CAF82" stroke-width="2"/>
+          <text x="140" y="146" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="700" fill="#2A6F54">新宿区</text>
+          <text x="140" y="162" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4CAF82">✦ 热门</text>
+
+          <rect x="48" y="190" width="88" height="55" rx="8" fill="#B0D8C8" stroke="#4CAF82" stroke-width="2"/>
+          <text x="92" y="216" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="700" fill="#2A6F54">世田谷区</text>
+          <text x="92" y="232" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4CAF82">✦ 热门</text>
+
+          <rect x="40" y="120" width="70" height="52" rx="8" fill="#B0D8C8" stroke="#4CAF82" stroke-width="2"/>
+          <text x="75" y="144" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="12" font-weight="700" fill="#2A6F54">杉并区</text>
+          <text x="75" y="160" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#4CAF82">✦ 热门</text>
+
+          <rect x="170" y="180" width="62" height="48" rx="7" fill="#C4EAD8" stroke="#7DB8A4" stroke-width="1.5"/>
+          <text x="201" y="202" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="700" fill="#3A8060">港区</text>
+          <text x="201" y="218" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A9878">六本木</text>
+
+          <rect x="132" y="180" width="52" height="48" rx="7" fill="#C4EAD8" stroke="#7DB8A4" stroke-width="1.5"/>
+          <text x="158" y="202" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="700" fill="#3A8060">渋谷区</text>
+          <text x="158" y="218" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A9878">代代木</text>
+
+          <rect x="196" y="98" width="62" height="48" rx="7" fill="#C4EAD8" stroke="#7DB8A4" stroke-width="1.5"/>
+          <text x="227" y="120" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="700" fill="#3A8060">文京区</text>
+          <text x="227" y="136" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A9878">本郷</text>
+
+          <rect x="40" y="74" width="66" height="46" rx="7" fill="#C4EAD8" stroke="#7DB8A4" stroke-width="1.5"/>
+          <text x="73" y="96" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="700" fill="#3A8060">中野区</text>
+          <text x="73" y="112" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A9878">方南</text>
+
+          <rect x="196" y="46" width="56" height="42" rx="6" fill="#DDF0E8" stroke="#A8D4BC" stroke-width="1"/>
+          <text x="224" y="66" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#5A8868">豊島区</text>
+          <text x="224" y="80" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#7AAA88">池袋</text>
+
+          <rect x="262" y="98" width="56" height="42" rx="6" fill="#DDF0E8" stroke="#A8D4BC" stroke-width="1"/>
+          <text x="290" y="118" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" fill="#5A8868">台東区</text>
+          <text x="290" y="132" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#7AAA88">浅草</text>
+
+          <!-- 指北 -->
+          <g transform="translate(370,24)">
+            <circle r="16" fill="white" stroke="#B0D8C8" stroke-width="1"/>
+            <text x="0" y="-3" text-anchor="middle" font-size="8" font-weight="700" fill="#4CAF82">N</text>
+            <polygon points="0,-13 2.5,-3 0,1 -2.5,-3" fill="#4CAF82"/>
+            <polygon points="0,13 2.5,3 0,-1 -2.5,3" fill="#B0C8B8"/>
+          </g>
+
+          <!-- 标题 -->
+          <rect x="10" y="10" width="120" height="26" rx="13" fill="#4CAF82"/>
+          <text x="70" y="27" text-anchor="middle" font-family="Noto Sans SC,sans-serif" font-size="11" font-weight="700" fill="white">东京 23 区服务范围</text>
+
+          <!-- 图例 -->
+          <rect x="10" y="302" width="10" height="10" rx="2" fill="#B0D8C8" stroke="#4CAF82" stroke-width="1.5"/>
+          <text x="25" y="312" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A8868">重点区域</text>
+          <rect x="95" y="302" width="10" height="10" rx="2" fill="#DDF0E8" stroke="#A8D4BC" stroke-width="1"/>
+          <text x="110" y="312" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A8868">常规服务区</text>
+          <path d="M195,307 Q205,302 215,307" stroke="#C2DDE8" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <text x="222" y="312" font-family="Noto Sans SC,sans-serif" font-size="9" fill="#5A8868">河川</text>
+        </svg>
+      </div>
+      <div>
+        <div class="area-tags">
+          <span class="area-tag hot">✦ 新宿区</span>
+          <span class="area-tag hot">✦ 世田谷区</span>
+          <span class="area-tag hot">✦ 杉并区</span>
+          <span class="area-tag">港区</span>
+          <span class="area-tag">渋谷区</span>
+          <span class="area-tag">文京区</span>
+          <span class="area-tag">中野区</span>
+          <span class="area-tag">豊島区</span>
+          <span class="area-tag">台東区</span>
+          <span class="area-tag">墨田区</span>
+          <span class="area-tag">品川区</span>
+          <span class="area-tag">目黒区</span>
+          <span class="area-tag">その他…</span>
+        </div>
+        <div class="area-note">
+          📍 <strong>东京 23 区全部可以来</strong>，距离较远的区域可能有交通费附加（约 ¥500–¥1,500），预约时会提前告知。<br><br>
+          🚃 神奈川（横滨/川崎）、埼玉、千叶等周边也可安排，请联系我们确认具体报价。<br><br>
+          ⏰ 营业时间：每日 8:00–19:00，节假日照常，紧急情况可商量。
+        </div>
+        <div style="margin-top:1.2rem">
+          <a href="#cta" class="btn-blue">📍 确认您所在区域 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <span class="sec-chip">FAQ · 常见问题</span>
+    <h2 class="sec-title">预约前先看看</h2>
+    <p class="sec-desc">有其他问题直接发消息问，不用客气。</p>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">退租清扫做完，押金真的能退回来吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">我们熟悉日本原状回復的标准，会针对房东通常检查的重点区域（浴室、厨房、墙面、窗户）做专项处理。过去服务的客户中，绝大部分一次验收通过，押金顺利全退。但最终结果取决于房东，我们无法作出保证，只能保证做到最好的状态。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">清洁用的是什么产品？安全吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">我们使用市售专业清洁剂，对应不同污染类型（油污、水垢、霉菌）选用最合适的产品。家中有小孩、宠物或过敏人士的，请提前告知，我们会尽量使用低刺激性产品，并做好通风处理。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">我不在家可以清洁吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">可以，很多客户会把钥匙放在门口或提前告知进门方式，清洁完毕后我们拍照记录并通过 LINE / 微信发给您确认。如需到场验收，也可以约好时间您回来检查。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">当天可以预约吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">档期有空时可以当天安排，但不能保证每次都有。建议提前 2–3 天联系，退租清扫建议提前 1 周，以确保有充足的时间和人手。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">清洁完不满意怎么办？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">完工后请您当场检查，有遗漏的地方我们当场补做，直到您满意为止。确认没有问题后再付款，我们不会催付。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">需要我提供清洁工具或材料吗？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">不需要，我们自带全套清洁工具和材料，您只需要确保当天有水和电可以使用即可。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">支持哪些付款方式？<span class="faq-ico">＋</span></div>
+        <div class="faq-a">支持现金、PayPay、银行转账（振込）。暂不支持信用卡，请提前确认您方便的付款方式。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <h2 class="cta-title">发张照片来，马上报价</h2>
+      <p class="cta-sub">LINE 或微信发几张照片，告诉我们地址和需求，5 分钟内给出报价。<br>不好意思开口问价格？没关系，问了不一定要做，完全无压力。</p>
+      <div class="cta-btns">
+        <a href="https://line.me/ti/p/XXXXXXXX" class="cta-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          LINE 免费询价
+        </a>
+        <a href="tel:+81-XXXXXXXXXX" class="cta-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.11 12 19.79 19.79 0 0 1 1.09 3.38 2 2 0 0 1 3.08 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          直接打电话
+        </a>
+        <a href="weixin://dl/business" class="cta-btn ghost">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M12 2C6.48 2 2 6.02 2 11c0 2.76 1.28 5.23 3.3 6.94L4 22l4.36-1.59A10.66 10.66 0 0 0 12 21c5.52 0 10-4.02 10-9S17.52 2 12 2z"/></svg>
+          微信：CLEAN_TOKYO
+        </a>
+      </div>
+      <p class="cta-note">营业时间：每日 8:00–19:00 · 节假日照常 · 通常 30 分钟内回复</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>净洁生活 · 东京华人专业保洁</strong></p>
+  <p style="margin-top:0.4rem">© 2025 净洁生活 · 东京23区家庭清洁服务 · 华人师傅</p>
+</footer>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+// 入场动画（Intersection Observer）
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.svc-card, .wp, .rv-card, .ba-card, .pstep').forEach(el => {
+  el.style.cssText += 'opacity:0;transform:translateY(16px);transition:opacity 0.5s ease,transform 0.5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
